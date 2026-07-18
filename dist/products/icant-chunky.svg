@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="900" fill="#171717"/>
+<radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 370) rotate(90) scale(430)"><stop stop-color="#333"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<rect x="0" y="0" width="900" height="900" fill="url(#g)"/>
+<path d="M220 535C300 410 460 435 555 500C610 537 700 535 735 575C760 604 735 660 690 660H255C190 660 180 590 220 535Z" fill="#060606" stroke="#555" stroke-width="6"/><path d="M245 625H720" stroke="#e7e7e7" stroke-width="22"/><path d="M375 435L520 555" stroke="#f3f3f3" stroke-width="13"/><path d="M420 420L560 540" stroke="#f3f3f3" stroke-width="12"/><text x="510" y="585" fill="#fff" font-family="Georgia" font-size="45">IC</text>
+<text x="450" y="820" fill="#777" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" letter-spacing="4">ICANT</text>
+<text x="450" y="855" fill="#4e4e4e" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" letter-spacing="2">CHUNKY</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="900" fill="#171717"/>
+<radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 370) rotate(90) scale(430)"><stop stop-color="#333"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<rect x="0" y="0" width="900" height="900" fill="url(#g)"/>
+
+<path d="M312 214L405 165H495L588 214L670 340L588 389L545 319V676H355V319L312 389L230 340L312 214Z" fill="#f2f2f2" stroke="#3e3e3e" stroke-width="5"/>
+<path d="M405 165C410 210 490 210 495 165" stroke="#777" stroke-width="7"/>
+<text x="450" y="402" fill="#aaa" font-family="Georgia, serif" font-size="64" text-anchor="middle" font-weight="bold">ICANT</text>
+<g fill="#e8d2c0" opacity=".82"><ellipse cx="383" cy="445" rx="13" ry="23" transform="rotate(-35 383 445)"/><ellipse cx="505" cy="470" rx="9" ry="19" transform="rotate(28 505 470)"/><ellipse cx="474" cy="365" rx="8" ry="17" transform="rotate(-10 474 365)"/><ellipse cx="422" cy="510" rx="8" ry="14" transform="rotate(45 422 510)"/></g>
+
+<text x="450" y="820" fill="#777" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" letter-spacing="4">ICANT</text>
+<text x="450" y="855" fill="#4e4e4e" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" letter-spacing="2">BASIC TEE</text>
+</svg>

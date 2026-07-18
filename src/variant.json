@@ -1,0 +1,49 @@
+{
+  "name": "ICANT GRAFITE",
+  "tag": "CANT? MAKE IT CAN.",
+  "theme": {
+    "bg": "#101113",
+    "panel": "#181a1d",
+    "text": "#f4f4f2",
+    "muted": "#a7a9ad",
+    "accent": "#c7ff2e",
+    "accent2": "#8b5cf6",
+    "line": "#303238",
+    "font": "Impact, Haettenschweiler, Arial Narrow Bold, sans-serif"
+  },
+  "heroTitle": "RUA, ATITUDE E MOVIMENTO",
+  "heroText": "Streetwear com linguagem grafite, visual urbano e controle total pelo painel.",
+  "categories": [
+    "Camisetas",
+    "Calças",
+    "Tênis",
+    "Acessórios"
+  ],
+  "products": [
+    [
+      "Oversized Graffiti Tee",
+      79.9,
+      "Camisetas",
+      "👕"
+    ],
+    [
+      "Baggy Street Jeans",
+      159.9,
+      "Calças",
+      "👖"
+    ],
+    [
+      "Chunky Asphalt",
+      189.9,
+      "Tênis",
+      "👟"
+    ],
+    [
+      "Spray Logo Cap",
+      69.9,
+      "Acessórios",
+      "🧢"
+    ]
+  ],
+  "slug": "icant-grafite-editor-total"
+}

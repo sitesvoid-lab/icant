@@ -1,0 +1,13 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="900" fill="#171717"/>
+<radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 370) rotate(90) scale(430)"><stop stop-color="#333"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<rect x="0" y="0" width="900" height="900" fill="url(#g)"/>
+
+<path d="M330 210L405 166H495L570 210L700 530L605 575L545 345V690H355V345L295 575L200 530L330 210Z" fill="#070707" stroke="#3e3e3e" stroke-width="5"/>
+<path d="M405 166C411 212 489 212 495 166" stroke="#777" stroke-width="7"/>
+<text x="450" y="402" fill="#fff" font-family="Georgia, serif" font-size="58" text-anchor="middle">IC</text>
+<g fill="#f4f4f4" opacity=".8"><circle cx="270" cy="435" r="10"/><circle cx="632" cy="435" r="10"/><circle cx="285" cy="470" r="7"/><circle cx="615" cy="470" r="7"/></g>
+
+<text x="450" y="820" fill="#777" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" letter-spacing="4">ICANT</text>
+<text x="450" y="855" fill="#4e4e4e" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" letter-spacing="2">LONGSLEEVE</text>
+</svg>

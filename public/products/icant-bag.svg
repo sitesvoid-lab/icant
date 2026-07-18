@@ -1,0 +1,8 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="900" fill="#171717"/>
+<radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 370) rotate(90) scale(430)"><stop stop-color="#333"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+<rect x="0" y="0" width="900" height="900" fill="url(#g)"/>
+<path d="M285 350C300 275 600 275 615 350" stroke="#555" stroke-width="20" fill="none"/><rect x="235" y="345" width="430" height="300" rx="35" fill="#060606" stroke="#555" stroke-width="5"/><path d="M235 445H665" stroke="#222" stroke-width="5"/><text x="450" y="530" fill="#fff" font-family="Georgia" font-size="72" text-anchor="middle">IC</text>
+<text x="450" y="820" fill="#777" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" letter-spacing="4">ICANT</text>
+<text x="450" y="855" fill="#4e4e4e" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" letter-spacing="2">BAG</text>
+</svg>
